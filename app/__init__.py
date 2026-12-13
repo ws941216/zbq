@@ -1,0 +1,1 @@
+"""ZBQ authentication demo application."""
